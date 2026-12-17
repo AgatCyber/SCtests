@@ -1,0 +1,21 @@
+{
+  "version": "2.6.2",
+  "release_version": "123",
+  "released_at": "2026-12-23",
+  "summary": {
+    "title": "New Threat Model",
+    "owner": "123",
+    "description": "App",
+    "id": 0
+  },
+  "detail": {
+    "configuration": {
+      "renderMarkdown": true
+    },
+    "contributors": [],
+    "diagrams": [],
+    "diagramTop": 0,
+    "reviewer": "123",
+    "threatTop": 0
+  }
+}
